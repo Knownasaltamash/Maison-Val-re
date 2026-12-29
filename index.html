@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0f3d3a">
+  <meta name="description" content="Maison Valère is a Geneva studio for residential interior architecture, design and furnishing. Explore the houses and apartments in our portfolio.">
+  <title>Maison Valère — Interior Architecture &amp; Design</title>
+  <link rel="icon" href="assets/monogram.svg">
+  <link rel="preload" href="fonts/BodoniModa-Display.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/PinyonScript-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/02-the-reading-room.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 68 54">  <path d="M3 3h12.5L34 39.6 51.5 3H65v1h-5v36h5v1H48v-1h5V5L33 46.5h-1L11 5v30q0 5 6 5v1H3v-1q6 0 6-5V4H3z"/>
+  <path d="M16 14h13v1h-4.5l13 32L49 18.8q1.5-3.8-4.5-3.8v-1H56v1q-3.7 0-5.4 4.2L37 52h-1L20.5 15H16z"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M3 3l18 18M3 21 21 3"/></symbol>
+  </svg>
+  <a class="skip" href="#studio">Skip to studio</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Maison Valère home"><svg class="monogram" viewBox="0 0 68 54" aria-hidden="true"><use href="#mark"/></svg>Maison Valère</a>
+    <nav aria-label="Main navigation">
+      <div class="nav-items">
+        <a href="#studio">The Studio</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <button data-show="inquiry">Get in touch</button>
+      </div>
+      <a class="book-link" href="#booking">Book Now</a>
+    </nav>
+    <button class="menu-button" data-show="menu" aria-label="Open menu" aria-haspopup="dialog">Menu<span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Featured interiors" aria-roledescription="carousel">
+      <div class="slides">
+        <div class="slide current"><img src="assets/02-the-reading-room.jpg" alt="Sculptural chairs, a curved black lamp and garden views at Maison du Parc" fetchpriority="high"></div>
+        <div class="slide"><img src="assets/01-rust-velvet.webp" alt="A rust-red velvet sofa in the Salon Rosier" fetchpriority="low"></div>
+        <div class="slide"><img src="assets/03-botanical-walls.webp" alt="A hand-painted dining nook at Appartement Flora" fetchpriority="low"></div>
+        <div class="slide"><img src="assets/villa-3.5.webp" alt="The glass garden room at Villa Bellevue" fetchpriority="low"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow descriptor">Interior Architecture &amp; Design</p>
+        <h1><span>The Art</span> <em>of</em> <span>Living</span></h1>
+        <a class="hero-link" href="#projects">Explore projects</a>
+      </div>
+      <div class="photo-steps" role="group" aria-label="Choose a featured interior"></div>
+    </section>
+
+    <section class="studio" id="studio" aria-labelledby="studio-title">
+      <div class="studio-frame">
+        <div class="vignettes" aria-hidden="true">
+          <img src="assets/04-garden-entrance.jpg" alt="" loading="lazy">
+          <img src="assets/05-woven-pendant.jpg" alt="" loading="lazy">
+          <img src="assets/06-the-garden-bath.jpg" alt="" loading="lazy">
+          <img src="assets/07-under-the-canopy.jpg" alt="" loading="lazy">
+        </div>
+        <div class="studio-copy reveal">
+          <p class="eyebrow">The studio</p>
+          <h2 id="studio-title">A home begins<br>with the way<br>you <em>live.</em></h2>
+          <p class="copy">Maison Valère is a Geneva studio working in interior architecture and design. We shape private homes around the rituals of their owners, from the light at the breakfast table to the last lamp switched off at night.</p>
+          <a href="#services" class="line-link">Our services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cinema" id="cinema" aria-labelledby="cinema-title">
+      <video class="reel" muted loop playsinline preload="none" aria-hidden="true"
+             disablepictureinpicture disableremoteplayback
+             poster="assets/villa-2.5.webp" src="assets/Privalia-hero.mp4"></video>
+      <h2 id="cinema-title">A Portrait of Geneva</h2>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="projects-heading reveal">
+        <h2 id="projects-title">Selected Projects</h2>
+        <div class="layout-switch" role="group" aria-label="Project layout">
+          <button data-layout="gallery" aria-pressed="true"><svg class="icon" viewBox="0 0 18 18"><path d="M1 1h6v6H1zM11 1h6v6h-6zM1 11h6v6H1zM11 11h6v6h-6z"/></svg>Gallery</button>
+          <button data-layout="list" aria-pressed="false"><svg class="icon" viewBox="0 0 18 18"><path d="M0 3h18M0 9h18M0 15h18"/></svg>List</button>
+        </div>
+      </div>
+      <div id="collection" class="collection" data-view="gallery">
+        <a class="project reveal" href="#project/maison-du-parc">
+          <div class="project-photo"><img loading="lazy" src="assets/02-the-reading-room.jpg" alt="Window seating under an arc lamp"></div>
+          <div class="caption"><h3>Maison du Parc</h3><span>Geneva, Switzerland</span></div>
+        </a>
+        <a class="project reveal" href="#project/salon-rosier">
+          <div class="project-photo"><img loading="lazy" src="assets/01-rust-velvet.webp" alt="A velvet sofa and vintage armchair"></div>
+          <div class="caption"><h3>Salon Rosier</h3><span>Lausanne, Switzerland</span></div>
+        </a>
+        <a class="project reveal" href="#project/appartement-flora">
+          <div class="project-photo"><img loading="lazy" src="assets/03-botanical-walls.webp" alt="Open doors framing a botanical mural"></div>
+          <div class="caption"><h3>Appartement Flora</h3><span>Carouge, Switzerland</span></div>
+        </a>
+        <a class="project reveal" href="#project/villa-bellevue">
+          <div class="project-photo"><img loading="lazy" src="assets/Privalia-poster.webp" alt="A lakeside villa among mature trees"></div>
+          <div class="caption"><h3>Villa Bellevue</h3><span>Cologny, Switzerland</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="service-scenes" aria-hidden="true">
+        <img loading="lazy" src="assets/08-morning-light.webp" class="active" alt="">
+        <img loading="lazy" src="assets/10-olive-linen.webp" alt="">
+        <img loading="lazy" src="assets/oak-table.webp" alt="">
+      </div>
+      <div class="service-intro reveal">
+        <h2 class="eyebrow" id="services-title">Our services</h2>
+        <div aria-live="polite" aria-atomic="true">
+          <div class="service-detail" id="architecture">
+            <h3>Interior Architecture</h3>
+            <p class="copy">We plan how rooms connect, where daylight falls and how built-in pieces fit. We work with your architect and craftspeople from the first drawing to installation.</p>
+          </div>
+          <div class="service-detail" id="design" hidden>
+            <h3>Interior Design</h3>
+            <p class="copy">We build a palette around the pieces you love, then choose fabrics, lighting, furniture and art. We oversee delivery and place each piece in your home.</p>
+          </div>
+          <div class="service-detail" id="furniture" hidden>
+            <h3>Bespoke Furniture</h3>
+            <p class="copy">A dining table for a narrow room, a bench beneath a window. We design individual pieces with local makers and bring material samples to your home.</p>
+          </div>
+        </div>
+        <a href="#booking" class="line-link service-book">Book Now</a>
+      </div>
+      <div class="service-picker" role="group" aria-label="Choose a service">
+        <button aria-pressed="true" aria-controls="architecture"><span>01</span>Architecture</button>
+        <button aria-pressed="false" aria-controls="design"><span>02</span>Interior Design</button>
+        <button aria-pressed="false" aria-controls="furniture"><span>03</span>Bespoke Furniture</button>
+      </div>
+    </section>
+
+    <section class="booking" id="booking" aria-labelledby="booking-title" tabindex="-1">
+      <div class="booking-intro reveal">
+        <p class="eyebrow">Private consultation</p>
+        <h2 id="booking-title">Book <em>Now</em></h2>
+        <p class="copy">Tell us about your space and choose a time to talk. Your appointment is confirmed when the studio replies by email.</p>
+        <div class="booking-photo">
+          <img src="assets/villa-10.5.webp" alt="A pair of curved armchairs in a sunlit salon" loading="lazy">
+        </div>
+      </div>
+      <div class="booking-body">
+        <form id="booking-form">
+          <div class="booking-reference" hidden>
+            <span>Inspired by <strong id="reference-name"></strong></span>
+            <button type="button" id="clear-reference" aria-label="Remove project reference"><svg class="icon"><use href="#cross"/></svg></button>
+          </div>
+          <label>Your name<input name="name" autocomplete="name" required maxlength="100" pattern=".*\S.*"></label>
+          <label>Email address<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+          <label class="choice">Service
+            <select name="service">
+              <option>Interior Architecture</option>
+              <option>Interior Design</option>
+              <option>Bespoke Furniture</option>
+              <option selected>General consultation</option>
+            </select>
+          </label>
+          <label>Preferred date<input type="date" name="date" required></label>
+          <fieldset class="time-options">
+            <legend>Preferred time <span>Geneva time</span></legend>
+            <label><input type="radio" name="time" value="Morning"><span>Morning</span></label>
+            <label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+            <label><input type="radio" name="time" value="Flexible" checked><span>Flexible</span></label>
+          </fieldset>
+          <label class="booking-message">About your project <span>(optional)</span>
+            <textarea name="message" rows="2" maxlength="1000"></textarea>
+          </label>
+          <div class="booking-submit">
+            <button class="primary" type="submit">Review request</button>
+            <p class="note">You’ll review your request before sending it by email.</p>
+          </div>
+        </form>
+        <div class="request" id="booking-review" hidden>
+          <h3 tabindex="-1">Your request</h3>
+          <p class="note">No appointment has been reserved yet. <span id="booking-recipient">Add the studio’s address in your email app.</span></p>
+          <p id="request-text"></p>
+          <a class="primary" id="request-mail">Open email app</a>
+          <div class="draft-actions">
+            <button type="button" id="edit-request">Edit request</button>
+            <button type="button" id="copy-request">Copy request</button>
+          </div>
+          <span class="note" role="status" id="request-status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-bar">
+      <a href="#home" class="signature" aria-label="Maison Valère home"><svg class="monogram" viewBox="0 0 68 54" aria-hidden="true"><use href="#mark"/></svg></a>
+      <div class="copyright">© <span id="year"></span> Maison Valère <span>Geneva, Switzerland</span></div>
+      <button data-show="inquiry">Get in touch</button>
+      <button data-show="credits">Credits</button>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog id="menu" aria-label="Navigation">
+    <button class="close" aria-label="Close menu"><svg class="icon"><use href="#cross"/></svg></button>
+    <svg class="monogram" viewBox="0 0 68 54" aria-hidden="true"><use href="#mark"/></svg>
+    <nav aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#studio">The Studio</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#booking">Book Now</a>
+      <button data-show="inquiry">Get in touch</button>
+    </nav>
+    <span class="eyebrow">Maison Valère &nbsp; / &nbsp; Geneva</span>
+  </dialog>
+
+  <dialog id="project-view" class="full" aria-labelledby="case-title">
+    <div class="case-gallery" role="region" aria-label="Project photos" aria-roledescription="carousel">
+      <div class="case-images"></div>
+      <div class="photo-steps" role="group" aria-label="Choose a project photo"></div>
+    </div>
+    <div class="case-copy">
+      <button class="close" autofocus aria-label="Close project"><svg class="icon"><use href="#cross"/></svg></button>
+      <p class="eyebrow" id="case-place"></p>
+      <h2 id="case-title"></h2>
+      <p class="copy" id="case-story"></p>
+      <a class="primary case-book" href="#booking">Book Now</a>
+    </div>
+  </dialog>
+
+  <dialog id="inquiry" class="panel" aria-labelledby="contact-title">
+    <button class="close" aria-label="Close contact form"><svg class="icon"><use href="#cross"/></svg></button>
+    <p class="eyebrow">Maison Valère &nbsp; / &nbsp; Geneva</p>
+    <h2 id="contact-title">Get in touch</h2>
+    <form id="contact-form">
+      <label>Your name<input name="name" autocomplete="name" required maxlength="100" pattern=".*\S.*"></label>
+      <label>Email address<input name="email" autocomplete="email" type="email" required maxlength="254"></label>
+      <label class="choice">Service
+        <select name="service">
+          <option>Interior Architecture</option><option>Interior Design</option><option>Bespoke Furniture</option><option>General enquiry</option>
+        </select>
+      </label>
+      <label>Tell us about your project<textarea rows="3" name="message" required maxlength="1000"></textarea></label>
+      <button class="primary" type="submit">Prepare email</button>
+      <p class="note">Review your draft before opening your email app.</p>
+    </form>
+    <div id="draft" hidden>
+      <p class="note">Your draft is ready. <span id="recipient-note">Add a recipient in your email app before sending.</span></p>
+      <p id="draft-text"></p>
+      <a class="primary" id="send-email">Open email app</a>
+      <div class="draft-actions"><button type="button" id="edit">Edit draft</button><button type="button" id="copy">Copy draft</button></div>
+      <span class="note" role="status" id="copy-status"></span>
+    </div>
+  </dialog>
+
+  <dialog class="panel" id="credits" aria-labelledby="credits-title">
+    <button class="close" aria-label="Close credits"><svg class="icon"><use href="#cross"/></svg></button>
+    <h2 id="credits-title">Credits</h2>
+    <p>Maison Valère is a concept studio. Project titles, locations and descriptions are illustrative. Photographs and film belong to their respective creators.</p>
+    <a class="line-link" href="https://www.kimgordondesigns.com/" target="_blank" rel="noopener">Kim Gordon Designs</a>
+    <a class="line-link" href="https://www.casamomo.at/" target="_blank" rel="noopener">Casa Momo</a>
+    <a class="line-link" href="https://privalia.ch/" target="_blank" rel="noopener">Privalia</a>
+    <p>Typography in Bodoni Moda, Satoshi and Pinyon Script.</p>
+  </dialog>
+  <div id="cursor" aria-hidden="true"><span>View</span></div>
+</body>
+</html>
